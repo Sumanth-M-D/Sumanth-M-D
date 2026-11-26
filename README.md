@@ -1,95 +1,29 @@
-<!--
-**Sumanth-M-D/Sumanth-M-D** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Sumanth 👋
 
-Here are some ideas to get you started:
+**Senior Software Engineer at TransFi** · Full-stack: React, Next.js, Node.js, TypeScript · Bengaluru
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ... There are 10 types of people in the world. Those who get Binary and those who don't..
--->
+I build payment products end to end: the APIs and webhooks partners integrate with, and the React and Next.js screens merchants and payers use. TransFi is a fiat and crypto payments platform operating in 100+ countries. I joined in January 2025 and was promoted to Senior within ten months.
 
-# Hi!! 👋
+I like work where correctness matters and people depend on clear interfaces: payments, developer tools and data-heavy products.
 
-⚡ Fun fact: There are 10 types of people. Those who get Binary and those who don't..
+### What I've built at TransFi
+- **Merchant refunds, end to end:** API, webhooks, dashboards and balance accounting across seven codebases, with idempotency and a database guard against double refunds
+- **Pay with a connected wallet** in the Next.js payment widget, across 11 EVM chains, Solana and Bitcoin, so payers no longer copy an address and amount by hand
+- **Customer and admin dashboards:** data-heavy React and TypeScript screens with permissions, filters and exports
+- **APIs for integrators:** transfer handlers, payment re-pricing, a stable error contract, sandbox simulation endpoints, and changelogs and migration guides for our public API
 
-![Developer at work](https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif)
+<sub>This work is in private repositories on my work GitHub account, so it isn't visible here.</sub>
 
+### Projects
+| Project | What it shows |
+|---|---|
+| [V-Shop](https://github.com/Sumanth-M-D/V-Shop) | Full-stack e-commerce app in TypeScript: React + Redux Toolkit client, Express + MongoDB API, access and refresh tokens in httpOnly cookies |
+| [Entertainment App](https://github.com/Sumanth-M-D/Entertainment_app) | Movie and TV browser with sign-in and bookmarks; the Express server proxies TMDB so the API key never reaches the browser |
 
----
+### Stack
+**Daily:** TypeScript, JavaScript, React, Next.js, Node.js, Express, MongoDB, Redis, Tailwind CSS  
+**Also:** AWS (SQS, Lambda), Radix UI, TanStack Query, GitHub Actions, OpenAPI  
+**Learning:** SQL and PostgreSQL
 
-## 🔭 My Skillsets That Can Work for You
-
-I'm a dedicated Full Stack Web Developer with experience in:
-
-- JavaScript (fluent) 🌟
-- TypeScript (basic) 🐣
-- HTML, CSS, Bootstrap, SASS, Tailwind 🎨
-- React, jQuery ⚛️
-- MongoDB, PostgreSQL 📊
-- Node.js, Express.js 🛠️
-- Git, GitHub 🗃️
-- Responsive Web Design, REST API Development, MVC Architecture 🔧
-
-I am passionate about coding and always eager to learn and improve. My aim is to deliver clean, efficient, and maintainable code. I believe in continuous learning and collaboration to build great products. Let's create something amazing together! 🚀
-
-![Coding](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
-
----
-
-## 🌱 I’m Currently Learning
-
-- **React.js** ⚛️
-- **Next.js** 🔄
-- **SQL** 🗄️
-
-I'm excited about deepening my knowledge in these areas to build even more robust and scalable applications.
-
-
----
-
-## 💼 Why Work With Me
-
-- **Problem Solver**: I enjoy tackling challenges and finding innovative solutions.
-- **Team Player**: I thrive in collaborative environments and believe in the power of teamwork.
-- **Continuous Learner**: I stay updated with the latest technologies and best practices.
-- **Detail-Oriented**: I pay close attention to detail, ensuring high-quality and bug-free code.
-
-Working with me means getting a dedicated, passionate, and reliable developer who is committed to delivering the best possible results. Let's achieve great things together! 🌟
-
-
----
-
-## 📅 My Commitments
-
-- **HTML & CSS** - Udemy 📜
-- **Complete JavaScript** - Udemy 📜
-- **Node, Express, and MongoDB Bootcamp** - Udemy 📜
-- **Full Stack Web Development** - AlmaBetter (Pursuing) 📚
-- **Web Development (Full Stack)** - Udemy (Pursuing) 📚
-- **React, Next.js, Redux, and more** - Udemy (Pursuing) 📚
-- **SQL and Database** - Udemy (Pursuing) 📚
-
-I am committed to continuous learning and improvement. The certifications listed above reflect my dedication to mastering new technologies and keeping up-to-date with industry standards.
-
----
-
-## 📫 How to Reach Me
-
-- **Email**: [sumanthmdevadiga67@gmail.com](mailto:sumanthmdevadiga67@gmail.com)
-- **LinkedIn**: [Your LinkedIn Profile](http://www.linkedin.com/in/sumanth-devadiga-7ab4582a0)
-- **GitHub**: [Your GitHub Profile](https://github.com/Sumanth-M-D)
-
- I love connecting with different people so if you want to say hi, I'll be happy to meet you. 😊
-
----
-
-Thank you for visiting my profile! Have a great day! 🌟
-
-
-
-
+### Find me
+[LinkedIn](https://www.linkedin.com/in/sumanth-devadiga) · [Portfolio](https://sumanth-portfolio-theta.vercel.app) · sumanthmdevadiga67@gmail.com
